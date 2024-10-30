@@ -38,7 +38,7 @@ Essa é a tela para automatização da ficha, com algumas perguntas para serem r
 
 ## Tela Ficha
 
-![image](https://github.com/user-attachments/assets/3d10b896-009c-45a8-9c60-cd77264dd1fb)
+![image](https://github.com/user-attachments/assets/79f1c8be-295f-4617-9337-317d42d5867e)
 ![image](https://github.com/user-attachments/assets/3d82cad1-c8a6-4ba1-b6eb-7d7a67d8d354)
 
 
