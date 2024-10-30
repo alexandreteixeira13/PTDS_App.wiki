@@ -8,35 +8,39 @@ Essa é a tela de abertura do aplicativo, com o nome do mesmo ao meio e um botã
 
 ## Tela inicial (home) 
 
-![image](https://github.com/user-attachments/assets/2654c4f5-083f-41e7-bb79-f8826202ea9c)
+![image](https://github.com/user-attachments/assets/704e98ba-dba0-4892-a191-6e34bbbf6315)
 
 Essa e a tela inicial com um drawer a visão da tela ao apertar no mesmo com as opções selecionaveis
 
 ## Tela introdução ao sistema
 
-![image](https://github.com/user-attachments/assets/6e430ff4-0925-4458-90e0-d17ac0d680b5)
+![image](https://github.com/user-attachments/assets/bb1d11c2-ebf6-4e80-8427-41815e0172f6)
 
 Essa é a tela com um breve texto para dar uma leve introdução ao sistema
 
 ## Tela tutorial de criação manual
 
-![image](https://github.com/user-attachments/assets/853938ce-e5d2-47f1-9cee-cf57c728deb1)  ![image](https://github.com/user-attachments/assets/5c315007-80dd-49a4-b912-601936568ec2)
+![image](https://github.com/user-attachments/assets/aabcbb65-3ecb-4892-a81c-87a81f2d226a)  ![image](https://github.com/user-attachments/assets/7a87c005-f117-4099-a957-98ceb9f39aa2)
+
 
 Nessa tela esta indicando passo a passo como criar uma ficha no sistema de RPG - POR TRÁS DA SORTE (PTDS)
 
 ## Tela de criação automatica
 
-![image](https://github.com/user-attachments/assets/9e3dedca-1231-4ee7-84be-839ed8c6d470)
-![image](https://github.com/user-attachments/assets/0038a67f-1dad-4fcf-8853-cbf682c7bfa6)
+![image](https://github.com/user-attachments/assets/f39815f4-ed4c-4b33-b9cd-8b112f1c6695)
+![image](https://github.com/user-attachments/assets/3226ce91-e83e-405f-aa3f-9291d68c5657)
+<br>
+![image](https://github.com/user-attachments/assets/0876eb7d-7122-40d9-8b83-4bac06b0f053)
 
-![image](https://github.com/user-attachments/assets/8e0a41ec-d8c7-4a71-bd67-5ceeb907dc4e)
+
 
 Essa é a tela para automatização da ficha, com algumas perguntas para serem respondidas
 
 ## Tela Ficha
 
-![image](https://github.com/user-attachments/assets/d99c2fc0-1d15-4074-9529-7af0103c5521)
-![image](https://github.com/user-attachments/assets/7ecf53dd-9a59-43a1-bc67-7348d482633e)
+![image](https://github.com/user-attachments/assets/3d10b896-009c-45a8-9c60-cd77264dd1fb)
+![image](https://github.com/user-attachments/assets/3d82cad1-c8a6-4ba1-b6eb-7d7a67d8d354)
+
 
 E ao final, nós temos a pagina da ficha, com todas as informações contidas na mesma 
 
