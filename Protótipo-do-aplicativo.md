@@ -40,8 +40,3 @@ Essa é a tela para automatização da ficha, com algumas perguntas para serem r
 
 E ao final, nós temos a pagina da ficha, com todas as informações contidas na mesma 
 
-
-
-# Diagrama de classes
-
-![DiagramaDeClassesPTDS](https://github.com/user-attachments/assets/486c9741-01ba-46ee-9b41-750790f4443f)
