@@ -38,8 +38,9 @@ Essa é a tela para automatização da ficha, com algumas perguntas para serem r
 
 ## Tela Ficha
 
-![image](https://github.com/user-attachments/assets/79f1c8be-295f-4617-9337-317d42d5867e)
-![image](https://github.com/user-attachments/assets/3d82cad1-c8a6-4ba1-b6eb-7d7a67d8d354)
+![image](https://github.com/user-attachments/assets/f0715187-4f30-4e8b-841b-2b59dec6634b)
+![image](https://github.com/user-attachments/assets/6458360a-8c24-425e-ad2c-fff37e6fee0f)
+
 
 
 E ao final, nós temos a pagina da ficha, com todas as informações contidas na mesma 
