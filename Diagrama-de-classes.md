@@ -1,3 +1,5 @@
 # Diagrama de classes:
 
-![DiagramaDeClassesPTDS](https://github.com/user-attachments/assets/56e72805-69ec-4697-a07e-3d3bcfc8ee54)
+![Cópia de Coleta](https://github.com/user-attachments/assets/dd78c528-5563-4db0-ae4f-85775fedb8f5)
+
+
